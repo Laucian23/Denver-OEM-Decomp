@@ -1,0 +1,1 @@
+Firmware at: https://dumps.tadiphone.dev/dumps/motorola/denver/-/tree/user-12-S2RES32.29-16-1-9-1e846-release-keys
